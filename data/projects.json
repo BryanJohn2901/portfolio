@@ -1,0 +1,916 @@
+[
+ {
+  "slug": "supramed",
+  "title": "Supramed",
+  "kind": "Site institucional",
+  "cat": "saude",
+  "featured": true,
+  "desc": "Site institucional da Supramed Saúde, referência em gestão hospitalar e PPPs em saúde de alta complexidade, com mais de 35 anos de mercado.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://supramed-seven.vercel.app",
+  "date": "2026-05",
+  "embed": false
+ },
+ {
+  "slug": "dr-cicero-urban",
+  "title": "Dr. Cícero Urban",
+  "kind": "Site de médico",
+  "cat": "saude",
+  "featured": true,
+  "desc": "Site do mastologista Dr. Cícero Urban, de Curitiba, com foco em cirurgia oncoplástica e autoridade científica (+150 artigos).",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://dr-cicero-urban.vercel.app",
+  "date": "2026-05",
+  "embed": false
+ },
+ {
+  "slug": "lead-hunter",
+  "title": "Lead Hunter",
+  "kind": "Sistema web",
+  "cat": "sistemas",
+  "featured": true,
+  "desc": "Dashboard de prospecção B2B com scraping do Google Maps. O scraper visita cada perfil do Google Meu Negócio para montar a lista de leads.",
+  "tech": [
+   "TypeScript",
+   "Scraping",
+   "Dashboard"
+  ],
+  "url": "https://lead-wp.vercel.app",
+  "date": "2026-04",
+  "embed": true
+ },
+ {
+  "slug": "taskmonster",
+  "title": "TaskMonster",
+  "kind": "Sistema web",
+  "cat": "sistemas",
+  "featured": true,
+  "desc": "Gestão de demandas, clientes e projetos para equipes, com visão centralizada do andamento de cada entrega.",
+  "tech": [
+   "TypeScript",
+   "Dashboard"
+  ],
+  "url": "https://gestor-demandas-tau.vercel.app",
+  "date": "2026-08",
+  "embed": false
+ },
+ {
+  "slug": "simuladores-de-biomecanica",
+  "title": "Simuladores de Biomecânica",
+  "kind": "Plataforma educacional",
+  "cat": "sistemas",
+  "featured": true,
+  "desc": "Sistema em Next.js com os simuladores de biomecânica usados pelos alunos da Personal Trainer Academy.",
+  "tech": [
+   "Next.js",
+   "TypeScript"
+  ],
+  "url": "https://simuladores-pta.vercel.app",
+  "date": "2026-11",
+  "embed": true
+ },
+ {
+  "slug": "espaco-piramide-eventos",
+  "title": "Espaço Pirâmide Eventos",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": true,
+  "desc": "Site de espaço para eventos, com duas versões do layout para o cliente escolher e deploy em produção.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://piramide-eventos.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "fincash",
+  "title": "FinCash",
+  "kind": "Aplicativo web",
+  "cat": "sistemas",
+  "featured": false,
+  "desc": "Plataforma de educação financeira para iniciantes: simula cenários reais e monta trilhas de aprendizado personalizadas.",
+  "tech": [
+   "JavaScript"
+  ],
+  "url": "https://fin-cash.vercel.app",
+  "date": "2026-04",
+  "embed": true
+ },
+ {
+  "slug": "sitedg",
+  "title": "SiteDG",
+  "kind": "Ferramenta web",
+  "cat": "sistemas",
+  "featured": false,
+  "desc": "Ferramenta técnica de auditoria de sites para desenvolvedores: analisa performance e pontos de melhoria de uma página.",
+  "tech": [
+   "TypeScript"
+  ],
+  "url": "https://site-dg-eight.vercel.app",
+  "date": "2026-05",
+  "embed": true
+ },
+ {
+  "slug": "achados-da-web",
+  "title": "Achados da Web",
+  "kind": "Site de afiliados",
+  "cat": "sistemas",
+  "featured": false,
+  "desc": "Site de resenhas e seleções de produtos com as melhores ofertas, construído em Astro.",
+  "tech": [
+   "Astro"
+  ],
+  "url": "https://afiliados-steel.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "enviacurriculo",
+  "title": "EnviaCurrículo",
+  "kind": "Sistema web",
+  "cat": "sistemas",
+  "featured": false,
+  "desc": "Recebe um currículo, filtra as empresas cadastradas pela cidade da vaga e envia o arquivo por e-mail para todas elas. Front em React (Vite) e API serverless com Postgres.",
+  "tech": [
+   "React",
+   "Node.js",
+   "Postgres"
+  ],
+  "url": "https://enviacurriculo-six.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "quiz-seca-barriga-em-15-dias",
+  "title": "Quiz Seca Barriga em 15 Dias",
+  "kind": "Quiz de captação",
+  "cat": "sistemas",
+  "featured": false,
+  "desc": "Quiz interativo que gera um plano personalizado de 15 dias com alimentação e treino a partir das respostas.",
+  "tech": [
+   "JavaScript"
+  ],
+  "url": "https://quiz-cariani.vercel.app",
+  "date": "2026-11",
+  "embed": true
+ },
+ {
+  "slug": "nexo-digital",
+  "title": "Nexo Digital",
+  "kind": "Site de agência",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da agência de marketing e automação que conecta estratégia, dados e automação para escalar negócios.",
+  "tech": [
+   "TypeScript"
+  ],
+  "url": "https://nexo-gamma-ruby.vercel.app",
+  "date": "2026-07",
+  "embed": false
+ },
+ {
+  "slug": "clinica-baros",
+  "title": "Clínica Baros",
+  "kind": "Site de clínica",
+  "cat": "saude",
+  "featured": false,
+  "desc": "Site da clínica referência em cirurgia bariátrica e tratamento da obesidade.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://clinica-baros.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "hospital-heidelberg",
+  "title": "Hospital Heidelberg",
+  "kind": "Site institucional",
+  "cat": "saude",
+  "featured": false,
+  "desc": "Site do hospital psiquiátrico de Curitiba, em funcionamento desde 1975: emergência 24h e internação integral.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://hospitalheidelberg.vercel.app",
+  "date": "2026-08",
+  "embed": false
+ },
+ {
+  "slug": "dr-farid-bark-hamdar",
+  "title": "Dr. Farid Bark Hamdar",
+  "kind": "Página de procedimentos",
+  "cat": "saude",
+  "featured": false,
+  "desc": "Página para o cirurgião plástico guiar o paciente na escolha do procedimento ideal, como lipoaspiração de definição natural.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://servicos-farid.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "odonto-coser",
+  "title": "Odonto Coser",
+  "kind": "Site de clínica",
+  "cat": "saude",
+  "featured": false,
+  "desc": "Site da clínica odontológica de Araucária (PR), com 35 anos de experiência, foco em implantes e seção de especialistas.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://odontocoser.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "4-barras-jets",
+  "title": "4 Barras Jets",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da assistência técnica autorizada Yamaha para motos aquáticas: manutenção, revisão e peças.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://4barras.vercel.app",
+  "date": "2026-06",
+  "embed": false
+ },
+ {
+  "slug": "agis-car-service",
+  "title": "Agis Car Service",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site do centro automotivo do Batel, em Curitiba, com serviços e contato direto.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://agis-car-service.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "arteiros-personalizados",
+  "title": "Arteiros Personalizados",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Catálogo de ecobags, sacochilas e necessaires personalizados para empresas, com seção de contato e mapa.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://arteirospersonalizados.vercel.app",
+  "date": "2026-06",
+  "embed": false
+ },
+ {
+  "slug": "conceito-prime",
+  "title": "Conceito Prime",
+  "kind": "Site de agência",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da agência de marketing digital de Curitiba, com gestão de redes sociais e performance.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://conceito-prime.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "luzago-alimentos",
+  "title": "Luzago Alimentos",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da distribuidora de alimentos para o mercado atacadista, com formulário que envia currículos para planilha via Apps Script.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://luzagoalimentos.vercel.app",
+  "date": "2026-06",
+  "embed": false
+ },
+ {
+  "slug": "organic-foods",
+  "title": "Orgânic Foods",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da distribuidora de alimentos frescos e saudáveis de Maringá.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://org-nic-foods.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "natalis-persianas",
+  "title": "Nátalis Persianas",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site de persianas sob medida com hero em destaque, galeria de produtos e foco em elegância e conforto.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://natalis-persianas.vercel.app",
+  "date": "2026-06",
+  "embed": false
+ },
+ {
+  "slug": "m8-pneus-online",
+  "title": "M8 Pneus Online",
+  "kind": "Site comercial",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Loja online de revenda autorizada Continental em Curitiba, com rebranding completo de Magili para M8 Pneus.",
+  "tech": [
+   "TypeScript"
+  ],
+  "url": "https://pneus-orpin.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "federacao-catarinense-de-judo",
+  "title": "Federação Catarinense de Judô",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site estático da FCJ, gerado por script Python a partir de uma fonte única, hospedado na Vercel.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "Python"
+  ],
+  "url": "https://judosc.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "blsites",
+  "title": "BLSites",
+  "kind": "Site de agência",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site da agência de web design e marketing digital, focado em sites ultrarrápidos e performance.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://blsites.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "comunicore",
+  "title": "Comunicore",
+  "kind": "Redesign",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Redesign do site institucional da Comunicore, com identidade de comunicação premium.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://comunicore-redesign.vercel.app",
+  "date": "2026-02",
+  "embed": true
+ },
+ {
+  "slug": "chacara-paraiso-do-sol",
+  "title": "Chácara Paraíso do Sol",
+  "kind": "Site de turismo",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Day use, eventos e pousada em Campo Largo (PR), com wakeboard, futevôlei e galeria de fotos.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://ch-cara-para-so.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "clube-de-maes-marista",
+  "title": "Clube de Mães Marista",
+  "kind": "Landing page",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Página de experiência exclusiva de beach tennis para o Clube de Mães Marista.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://clubedemaesmarista.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "cafe-aurora",
+  "title": "Café Aurora",
+  "kind": "Conceito de marca",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Cafeteria fictícia com cafés especiais e pães de fermentação natural, criada para explorar animações suaves e identidade visual.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://cafe-ten-flax.vercel.app",
+  "date": "2026-11",
+  "embed": true
+ },
+ {
+  "slug": "wenorth-club",
+  "title": "WeNorth Club",
+  "kind": "Site institucional",
+  "cat": "negocios",
+  "featured": false,
+  "desc": "Site do clube de negócios do fitness e wellness no Brasil, com imagens WebP, animações suaves e galeria horizontal.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://wenorth.vercel.app",
+  "date": "2026-11",
+  "embed": true
+ },
+ {
+  "slug": "personal-trainer-academy",
+  "title": "Personal Trainer Academy",
+  "kind": "Site institucional",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Institucional da escola de pós, mentorias e cursos para personal trainers, a escola nº 1 em aulas práticas.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://institucional-pta.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "pta-pos-com-certificado-mec",
+  "title": "PTA · Pós com certificado MEC",
+  "kind": "Site institucional",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Segunda versão do institucional da PTA, com as pós-graduações MEC em destaque.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://institucional-personal-trainer-acad.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-biomecanica",
+  "title": "Pós em Biomecânica",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós-graduação em Biomecânica com aplicação prática, formato Especialista PRO.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://biomecanica.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-bodybuilding",
+  "title": "Pós em Bodybuilding",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós-graduação em Bodybuilding e Estética Corporal reconhecida pelo MEC.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://bodybuilding-theta.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-fisiologia-do-exercicio",
+  "title": "Pós em Fisiologia do Exercício",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós em Fisiologia do Exercício aplicada a grupos especiais.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://fisiologia-2026.vercel.app",
+  "date": "2026-02",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-musculacao-e-periodizacao",
+  "title": "Pós em Musculação e Periodização",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós em Musculação e Periodização Avançada reconhecida pelo MEC.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://musculacao-periodizacao-avancada.vercel.app",
+  "date": "2026-02",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-treinamento-feminino",
+  "title": "Pós em Treinamento Feminino",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós em Treinamento Feminino, 360h e reconhecimento MEC.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://treinamento-feminino.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "pos-em-treinamento-funcional",
+  "title": "Pós em Treinamento Funcional",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de vendas da pós em Treinamento Funcional, 18 meses e reconhecimento MEC.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://treinamento-funcional.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "certificacao-em-bodybuilding",
+  "title": "Certificação em Bodybuilding",
+  "kind": "Conjunto de páginas",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Conjunto de 8 páginas da Certificação em Bodybuilding e Estética Corporal, do lançamento à confirmação.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://pta-certificacao-em-bodybuilding.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "mentoria-scala-fitness",
+  "title": "Mentoria Scala Fitness",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página da mentoria para quem quer se tornar o treinador mais procurado da cidade pelo digital.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://pta-mentoria-scala.vercel.app",
+  "date": "2026-03",
+  "embed": true
+ },
+ {
+  "slug": "mentoria-scala-luana",
+  "title": "Mentoria Scala · Luana",
+  "kind": "Página de venda",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Versão da mentoria Scala Fitness com posicionamento, conteúdo e vendas, conduzida por Rafael Tonietto.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://pagina-luana.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "links-pta",
+  "title": "Links PTA",
+  "kind": "Página de links",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de links com especial de Biomecânica, Summit PTA 2026, pós-graduações e WhatsApp.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://pta-pagina-de-links.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "especial-de-biomecanica-turma-10",
+  "title": "Especial de Biomecânica · Turma 10",
+  "kind": "Landing page",
+  "cat": "educacao",
+  "featured": false,
+  "desc": "Página de captação do Especial de Biomecânica, Turma 10.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://especial-bio.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "black-friday-do-personal",
+  "title": "Black Friday do Personal",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Evento online gratuito e ao vivo em 16 e 17/11 para montar a oferta da Black Friday, com hero e fotos dos palestrantes.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://bf-pta-mentoria-scala.vercel.app",
+  "date": "2026-11",
+  "embed": true
+ },
+ {
+  "slug": "oferta-de-aniversario-pta",
+  "title": "Oferta de Aniversário PTA",
+  "kind": "Página de oferta",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "A maior oferta da história da PTA, reunindo pós-graduações e mentorias, com mensagem de WhatsApp personalizada.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://aniversario-pta.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "codigo-da-venda",
+  "title": "Código da Venda",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Workshop presencial PTA Digital para personal trainers, nutricionistas e fisioterapeutas.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://codigo-da-venda.vercel.app",
+  "date": "2026-10",
+  "embed": true
+ },
+ {
+  "slug": "intensivo-de-treinamento-feminino",
+  "title": "Intensivo de Treinamento Feminino",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Fim de semana de 2 dias ao vivo, nas máquinas, para aprender a prescrever treino feminino de verdade.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://desafio-expert-feminino.vercel.app",
+  "date": "2026-05",
+  "embed": true
+ },
+ {
+  "slug": "desafio-3x",
+  "title": "Desafio 3X",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "3 dias, 3 passos, 3x mais faturamento com consultoria online, com Rafael Tonietto.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://desafio3x.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "workshop-10k",
+  "title": "Workshop 10K",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Workshop de consultoria online com página de captação e confirmação.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://workshop-10-k.vercel.app",
+  "date": "2026-06",
+  "embed": false
+ },
+ {
+  "slug": "congresso-de-treinamento-feminino",
+  "title": "Congresso de Treinamento Feminino",
+  "kind": "Site de evento",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Congresso brasileiro em edição comemorativa do Mês do Profissional de Educação Física, com 7 especialistas.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://projeto-nexo-profissional-da-educac.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "impulse-empresarial",
+  "title": "Impulse Empresarial",
+  "kind": "Site de evento",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Encontro presencial de um dia para empresários em Mogi Mirim (SP), em 31 de julho.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://impulse-beta-teal.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "formacao-lex",
+  "title": "Formação LEX",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Página da formação Liderança Exponencial, com seção de ingressos.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://lex-o-liber-exponecial.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "imersao-lex",
+  "title": "Imersão LEX",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Página da imersão Líder Exponencial, com entrada no grupo e identidade rebrandeada para a Formação LEX.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://meteorico-mateus.vercel.app",
+  "date": "2026-06",
+  "embed": true
+ },
+ {
+  "slug": "personal-business-day",
+  "title": "Personal Business Day",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Imersão online e ao vivo de um dia com Henrique Batista, com barra de vagas preenchidas.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://personal-business-five.vercel.app",
+  "date": "2026-07",
+  "embed": true
+ },
+ {
+  "slug": "personal-business-aplicacao",
+  "title": "Personal Business · Aplicação",
+  "kind": "Página de aplicação",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Página de aplicação do Personal Business, de Henrique Battista.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://aplicacao-recebiba.vercel.app",
+  "date": "2026-08",
+  "embed": true
+ },
+ {
+  "slug": "maquina-de-posts",
+  "title": "Máquina de Posts",
+  "kind": "Landing page",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Método para personal trainers transformarem 1 gravação em 10 posts.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://maquina-de-posts.vercel.app",
+  "date": "2026-09",
+  "embed": true
+ },
+ {
+  "slug": "mateus-ribeiro-lider",
+  "title": "Mateus Ribeiro Líder",
+  "kind": "Página de links",
+  "cat": "eventos",
+  "featured": false,
+  "desc": "Página com os links oficiais de Mateus Ribeiro Líder.",
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "url": "https://mateusribeirolider.vercel.app",
+  "date": "2026-07",
+  "embed": false
+ }
+]
