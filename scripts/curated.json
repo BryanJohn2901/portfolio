@@ -62,5 +62,7 @@
  {"repo":"personalBusiness","title":"Personal Business Day","kind":"Landing page","cat":"eventos","desc":"Imersão online e ao vivo de um dia com Henrique Batista, com barra de vagas preenchidas.","tech":["HTML","CSS","JavaScript"]},
  {"repo":"aplicacaoRecebiba","title":"Personal Business · Aplicação","kind":"Página de aplicação","cat":"eventos","desc":"Página de aplicação do Personal Business, de Henrique Battista.","tech":["HTML","CSS","JavaScript"]},
  {"repo":"maquina-de-posts","title":"Máquina de Posts","kind":"Landing page","cat":"eventos","desc":"Método para personal trainers transformarem 1 gravação em 10 posts.","tech":["HTML","CSS","JavaScript"]},
- {"repo":"mateusribeirolider","title":"Mateus Ribeiro Líder","kind":"Página de links","cat":"eventos","desc":"Página com os links oficiais de Mateus Ribeiro Líder.","tech":["HTML","CSS","JavaScript"]}
+ {"repo":"mateusribeirolider","title":"Mateus Ribeiro Líder","kind":"Página de links","cat":"eventos","desc":"Página com os links oficiais de Mateus Ribeiro Líder.","tech":["HTML","CSS","JavaScript"]},
+ {"repo":"simuladoresConcurso","title":"Simulado Soldado PM-SP","kind":"Plataforma educacional","cat":"educacao","featured":true,"desc":"Simulados da prova objetiva de Soldado PM-SP com questões reais da VUNESP, cronômetro de 5 h, correção por disciplina e histórico salvo no navegador.","tech":["TypeScript","Vite"]},
+ {"repo":"dr-patricia-wong","title":"Dra. Patrícia Wong","kind":"Site de veterinária","cat":"saude","featured":true,"desc":"Site de uma página da médica veterinária Patrícia Wong, com atendimento em casa em Curitiba e região, SEO local e contato direto por WhatsApp.","tech":["HTML","Tailwind CSS","JavaScript"]}
 ]

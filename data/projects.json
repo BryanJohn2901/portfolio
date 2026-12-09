@@ -912,5 +912,36 @@
   "url": "https://mateusribeirolider.vercel.app",
   "date": "2026-07",
   "embed": false
+ },
+ {
+  "slug": "simulado-soldado-pm-sp",
+  "title": "Simulado Soldado PM-SP",
+  "kind": "Plataforma educacional",
+  "cat": "educacao",
+  "featured": true,
+  "desc": "Simulados da prova objetiva de Soldado PM-SP com questões reais da VUNESP, cronômetro de 5 h, correção por disciplina e histórico salvo no navegador.",
+  "tech": [
+   "TypeScript",
+   "Vite"
+  ],
+  "url": "https://simuladores-concurso.vercel.app",
+  "date": "2026-12",
+  "embed": true
+ },
+ {
+  "slug": "dra-patricia-wong",
+  "title": "Dra. Patrícia Wong",
+  "kind": "Site de veterinária",
+  "cat": "saude",
+  "featured": true,
+  "desc": "Site de uma página da médica veterinária Patrícia Wong, com atendimento em casa em Curitiba e região, SEO local e contato direto por WhatsApp.",
+  "tech": [
+   "HTML",
+   "Tailwind CSS",
+   "JavaScript"
+  ],
+  "url": "https://dr-patricia-wong.vercel.app",
+  "date": "2026-12",
+  "embed": false
  }
 ]

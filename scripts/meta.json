@@ -1078,5 +1078,25 @@
   "created": "2026-01-19",
   "pushed": "2026-01-19",
   "size": 317
+ },
+ {
+  "name": "simuladoresConcurso",
+  "url": "https://simuladores-concurso.vercel.app",
+  "code": "200",
+  "title": "Simulado Soldado PM-SP",
+  "desc": "Simulados da prova objetiva de Soldado PM-SP (VUNESP) com questões reais e correção automática.",
+  "created": "2026-12-02",
+  "pushed": "2026-12-02",
+  "size": 0
+ },
+ {
+  "name": "dr-patricia-wong",
+  "url": "https://dr-patricia-wong.vercel.app",
+  "code": "200",
+  "title": "Veterinária em Curitiba: atendimento em casa | Dra. Patrícia Wong",
+  "desc": "",
+  "created": "2026-12-01",
+  "pushed": "2026-12-01",
+  "size": 0
  }
 ]

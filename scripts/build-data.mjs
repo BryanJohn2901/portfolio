@@ -3,7 +3,7 @@ import fs from "node:fs";
 const curated = JSON.parse(fs.readFileSync("scripts/curated.json", "utf8"));
 const meta = Object.fromEntries(JSON.parse(fs.readFileSync("scripts/meta.json", "utf8")).map((m) => [m.name, m]));
 // sites que enviam X-Frame-Options (não podem ser embutidos em iframe)
-const noFrame = new Set(["workshop-10-k","mateusribeirolider","nexo-gamma-ruby","supramed-seven","hospitalheidelberg","gestor-demandas-tau","dr-cicero-urban","4barras","arteirospersonalizados","luzagoalimentos","natalis-persianas"]);
+const noFrame = new Set(["workshop-10-k","mateusribeirolider","nexo-gamma-ruby","supramed-seven","hospitalheidelberg","gestor-demandas-tau","dr-cicero-urban","4barras","arteirospersonalizados","luzagoalimentos","natalis-persianas","dr-patricia-wong"]);
 const slugify = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const out = [];
 for (const c of curated) {
